@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orbit Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <div class="score">
+                <span class="label">SCORE</span>
+                <span class="value" id="score">0</span>
+            </div>
+            <div class="time-display">
+                <span class="time-value" id="time">9:41</span>
+            </div>
+        </div>
+
+        <canvas id="gameCanvas"></canvas>
+
+        <div class="game-controls">
+            <button id="shootBtn" class="shoot-btn">SHOOT ●</button>
+            <div class="direction-controls">
+                <button id="leftBtn" class="direction-btn">←</button>
+                <button id="rightBtn" class="direction-btn">→</button>
+            </div>
+        </div>
+
+        <div class="game-info">
+            <div class="level-info">
+                <span class="level-text">Level <span id="levelNum">1</span></span>
+                <div class="progress-dots" id="progressDots"></div>
+            </div>
+        </div>
+
+        <div class="modal" id="gameOverModal">
+            <div class="modal-content">
+                <h2>GAME OVER</h2>
+                <p id="gameOverScore"></p>
+                <button id="restartBtn" class="restart-btn">RESTART</button>
+            </div>
+        </div>
+
+        <div class="modal" id="levelCompleteModal">
+            <div class="modal-content">
+                <h2>LEVEL COMPLETE!</h2>
+                <p id="levelCompleteScore"></p>
+                <button id="nextLevelBtn" class="restart-btn">NEXT LEVEL</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
